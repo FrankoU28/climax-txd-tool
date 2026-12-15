@@ -1,6 +1,8 @@
 <div align="center">
 
 # Climax TXD Tool
+[English version](README_en.md)
+
 Visor y editor de texturas
 ![Climax TXD Tool](images/ClimaxTXDTool.png)
 </div>
